@@ -1,0 +1,1 @@
+{"dependencies":{"genlayer-js":"latest"},"description":"Internet Court escrow for x402 agent payments, judged by a GenLayer Intelligent Contract","name":"internet-court-x402-escrow","scripts":{"demo":"node demo/run-case.mjs","deploy":"node demo/deploy.mjs"},"type":"module","version":"1.0.0"}

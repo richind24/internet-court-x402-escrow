@@ -1,0 +1,14 @@
+{
+  "id": "1",
+  "buyer": "buyer-agent-01",
+  "seller": "seller-agent-07",
+  "amount_micro_usdc": 500000,
+  "mandate": "Deliver a one-paragraph market brief on blue-chip stocks (large, established listed companies) with today's direction.",
+  "x402_payment_ref": "x402:base-sepolia:0.50USDC:demo-receipt-001",
+  "delivery": "Frozen chips are on sale this week. The potato snack aisle has a buy-one-get-one offer on crinkle-cut fries.",
+  "status": "DECIDED",
+  "verdict": "REFUND",
+  "reason": "The delivery discusses frozen potato chips instead of financial blue-chip stock markets as requested in the mandate.",
+  "payout_buyer_micro_usdc": 500000,
+  "payout_seller_micro_usdc": 0
+}
